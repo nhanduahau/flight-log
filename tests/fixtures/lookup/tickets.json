@@ -1,0 +1,11 @@
+﻿[
+  { "date":"2025-04-03","flight_number":"UA292","airline_name":"United Airlines","airline_icao":"UAL","origin_iata":"AUS","dest_iata":"SFO","dep_time":"19:44","arr_time":"21:42","aircraft_icao_type":"B38M","registration":"N17349" },
+  { "date":"2025-04-03","flight_number":"UA805","airline_icao":"UAL","origin_iata":"SFO","dest_iata":"ICN","dep_time":"23:40","arr_time":"04:20","arr_day_offset":2,"aircraft_icao_type":"B789","registration":"N24973" },
+  { "date":"2025-04-13","flight_number":"UA806","airline_icao":"UAL","origin_iata":"ICN","dest_iata":"SFO","dep_time":"11:30","arr_time":"06:10","aircraft_icao_type":"B789" },
+  { "date":"2025-03-27","flight_number":"DL7920","airline_icao":"DAL","origin_iata":"SGN","dest_iata":"ICN","dep_time":"08:05","arr_time":"15:05","aircraft_name":"Airbus A330-300" },
+  { "date":"2026-08-21","flight_number":"DL7920","airline_icao":"DAL","origin_iata":"SGN","dest_iata":"ICN","dep_time":"07:30","arr_time":"14:55","aircraft_name":"Boeing 787-9" },
+  { "date":"2025-05-22","flight_number":"DL3772","origin_iata":"AUS","dest_iata":"JAX","dep_time":"10:07","arr_time":"13:45","aircraft_icao_type":"E75L" },
+  { "date":"2025-05-26","flight_number":"DL3772","origin_iata":"JAX","dest_iata":"AUS","dep_time":"14:25","arr_time":"16:11","aircraft_icao_type":"E75L" },
+  { "date":"2024-03-03","flight_number":"JL0070","airline_icao":"JAL","origin_iata":"SGN","dest_iata":"HND","dep_time":"23:40","arr_time":"06:50","arr_day_offset":1 },
+  { "date":"2026-08-17","flight_number":"F92890","origin_iata":"DEN","dest_iata":"AUS","dep_time":"20:52","arr_time":"00:07","arr_day_offset":1 }
+]

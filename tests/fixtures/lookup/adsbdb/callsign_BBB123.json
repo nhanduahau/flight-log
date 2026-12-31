@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "body": {
+    "response": {
+      "flightroute": {
+        "callsign": "BBB123",
+        "callsign_icao": "BBB123",
+        "callsign_iata": "XY123",
+        "airline": {
+          "name": "Bravo Air",
+          "icao": "BBB",
+          "iata": "XY"
+        },
+        "origin": {
+          "country_iso_name": "VN",
+          "country_name": "Vietnam",
+          "elevation": 39,
+          "iata_code": "HAN",
+          "icao_code": "VVNB",
+          "latitude": 21.221201,
+          "longitude": 105.806999,
+          "municipality": "Hanoi",
+          "name": "Noi Bai International Airport"
+        },
+        "destination": {
+          "country_iso_name": "VN",
+          "country_name": "Vietnam",
+          "elevation": 33,
+          "iata_code": "SGN",
+          "icao_code": "VVTS",
+          "latitude": 10.8188,
+          "longitude": 106.652,
+          "municipality": "Ho Chi Minh City",
+          "name": "Tan Son Nhat International Airport"
+        }
+      }
+    }
+  }
+}

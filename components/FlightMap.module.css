@@ -1,0 +1,75 @@
+.map:global(.leaflet-container) {
+  background: radial-gradient(ellipse at center, #10263a, #0a1728);
+  border-block: 1px solid var(--color-border);
+}
+
+.map :global(.fl-route) {
+  filter: drop-shadow(0 0 2px #f5b84155);
+}
+
+.map :global(.fl-dot) {
+  filter: drop-shadow(0 0 3px #4cc9f066);
+}
+
+.airport,
+.city,
+.region,
+.country {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px #0b1220;
+}
+
+.airport {
+  font: 600 12px var(--font-mono);
+  color: #dcf7ff;
+  background: #081729d9;
+  border: 1px solid #6ddfff52;
+  border-radius: 5px;
+}
+
+.airport span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-inline: 6px;
+  min-width: 0;
+}
+
+.airport small {
+  color: #bed5e4;
+  font: 500 11px var(--font-sans);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.country,
+.region {
+  color: #9cb4ca;
+  text-transform: uppercase;
+  font: 600 10px var(--font-sans);
+  letter-spacing: 0.12em;
+}
+
+.region {
+  font-weight: 500;
+  color: #839eb4;
+}
+
+.city {
+  font: 500 11px var(--font-sans);
+  color: #b4c9da;
+  justify-content: flex-start;
+}
+
+.city::before {
+  content: "";
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  margin-inline-end: 4px;
+  background-color: currentColor;
+}

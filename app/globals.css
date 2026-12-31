@@ -1,0 +1,263 @@
+@import "tailwindcss";
+
+/* SRS §4.9.4, Bảng 27 (colours) and Bảng 28 (type). */
+@theme {
+  --color-bg: #0b1220;
+  --color-surface: #121a2b;
+  --color-surface-2: #18233a;
+  --color-border: #24314f;
+  --color-text: #e6edf7;
+  --color-muted: #8a98b5;
+  --color-accent: #f5b841;
+  --color-info: #4cc9f0;
+  --color-danger: #f87171;
+  --color-success: #4ade80;
+
+  --font-sans: "Inter Variable", Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+
+  /* 4 px grid; card padding 20, gap 16; radius card 12, control 8 */
+  --radius-card: 12px;
+  --radius-control: 8px;
+  --spacing-card: 20px;
+  --spacing-gap: 16px;
+  --container-content: 1280px;
+
+  --animate-fl-draw: fl-draw 600ms ease-out;
+  --animate-fl-slide: fl-slide 200ms ease-out;
+  --animate-fl-fade: fl-fade 150ms ease-out;
+
+  @keyframes fl-draw {
+    from {
+      stroke-dasharray: 6000;
+      stroke-dashoffset: 6000;
+    }
+    to {
+      stroke-dasharray: 6000;
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes fl-slide {
+    from {
+      transform: translateX(24px);
+      opacity: 0;
+    }
+    to {
+      transform: none;
+      opacity: 1;
+    }
+  }
+  @keyframes fl-fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-border);
+  }
+  html {
+    background: var(--color-bg);
+    color: var(--color-text);
+    color-scheme: dark;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    background: var(--color-bg);
+    color: var(--color-text);
+    min-height: 100vh;
+  }
+  /* Visible focus everywhere, in accent (SR-NF-10). */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline-offset: 0;
+  }
+  button,
+  [role="button"],
+  summary {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: color-mix(in srgb, var(--color-muted) 80%, transparent);
+  }
+}
+
+/* Bảng 28 roles */
+@utility fl-label {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-muted);
+}
+@utility fl-num {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+@utility fl-code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+}
+@utility fl-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+@utility fl-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--spacing-card);
+  min-width: 0;
+}
+@utility fl-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  background-color: #0e1728;
+  border: 1px solid #384966;
+  border-radius: 10px;
+  padding: 9px 12px;
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.4;
+  transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+  &:hover:enabled {
+    border-color: #556c8e;
+  }
+  &:focus {
+    background-color: #101d32;
+    border-color: var(--color-info);
+    outline: 1px solid var(--color-info);
+    box-shadow: 0 0 0 4px rgb(76 201 240 / 11%);
+  }
+  &:disabled {
+    opacity: 0.7;
+  }
+  &::placeholder {
+    color: var(--color-muted);
+    text-transform: none;
+  }
+}
+
+@layer utilities {
+  select.fl-input {
+    appearance: none;
+    padding-right: 34px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%239badca' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 11px center;
+    background-size: 16px;
+  }
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.75;
+  }
+}
+@utility fl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: var(--radius-control);
+  padding: 7px 14px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  white-space: nowrap;
+  transition: filter 150ms ease, opacity 150ms ease;
+  &:hover:enabled {
+    filter: brightness(1.12);
+  }
+  &:disabled {
+    opacity: 0.65;
+  }
+}
+@utility fl-btn-primary {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-bg);
+}
+@utility fl-btn-danger {
+  background: transparent;
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+/* Input with an error: red border plus a text line below (never colour alone). */
+[aria-invalid="true"] {
+  border-color: var(--color-danger) !important;
+}
+
+/* ---------- Leaflet (dark map, readable attribution) ---------- */
+.leaflet-container {
+  background: var(--color-bg);
+  font-family: var(--font-sans);
+}
+.leaflet-control-attribution.leaflet-control {
+  background: rgba(11, 18, 32, 0.85);
+  color: var(--color-text);
+  font-size: 11px;
+  padding: 1px 6px;
+}
+.leaflet-control-attribution a {
+  color: var(--color-info);
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-bottom-color: var(--color-border);
+}
+.leaflet-tooltip.fl-tooltip {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: none;
+  font-size: 13px;
+  padding: 6px 10px;
+}
+.leaflet-tooltip.fl-tooltip::before {
+  display: none;
+}
+path.fl-route {
+  animation: var(--animate-fl-draw);
+}
+
+/* Reduced motion: no animations or transitions (SR-NF-10). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "body": [{
+    "number": "VN 602",
+    "airline": { "name": "Vietnam Airlines", "iata": "VN", "icao": "HVN" },
+    "departure": { "airport": { "iata": "SGN" }, "scheduledTimeLocal": "2026-01-05 07:15+07:00" },
+    "arrival": { "airport": { "iata": "HAN" }, "scheduledTimeLocal": "2026-01-05 09:20+07:00" },
+    "aircraft": { "reg": "VN-A321" }
+  }]
+}

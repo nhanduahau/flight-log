@@ -1,0 +1,6 @@
+flight_number,airline_name,date,origin_iata,dest_iata,dep_local,arr_local,duration_min,duration_source,aircraft_icao_type,note
+VN215,Vietnam Airlines,2023-06-01,SGN,HAN,2023-06-01T06:00,2023-06-01T08:05,125,times,A321,
+,,2023-07-01,DAD,HAN,,,,,,Không có số hiệu
+VN253,Vietnam Airlines,2026-03-14,SGN,HAN,2026-03-14T06:00,2026-03-14T08:05,125,times,A321,Trùng F1
+VN1,Vietnam Airlines,2023-08-01,SGN,XYZ,,,,,A321,
+VN2,Vietnam Airlines,2026-11-17,SGN,HAN,2026-11-17T06:00,2026-11-17T08:05,,times,A321,Ngày mai

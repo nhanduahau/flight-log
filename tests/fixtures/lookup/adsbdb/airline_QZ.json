@@ -1,0 +1,6 @@
+{
+  "status": 429,
+  "body": {
+    "response": "rate limited"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-04 17:05Z",
+          "local": "2026-01-05 00:05+07:00"
+        }
+      },
+      "arrival": {
+        "scheduledTime": {
+          "utc": "2026-01-04 22:35Z",
+          "local": "2026-01-05 07:35+09:00"
+        }
+      },
+      "number": "VN 601",
+      "status": "Unknown",
+      "aircraft": {
+        "model": "Boeing 787-9 Dreamliner"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    }
+  ]
+}

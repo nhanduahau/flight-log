@@ -1,0 +1,121 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "departure": {
+        "airport": {
+          "icao": "VVDN",
+          "iata": "DAD",
+          "name": "Da Nang",
+          "shortName": "Da Nang",
+          "municipalityName": "Da Nang",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 16.0439,
+            "lon": 108.199
+          }
+        },
+        "scheduledTimeLocal": "2026-03-10 09:30+07:00",
+        "scheduledTimeUtc": "2026-03-10 02:30Z",
+        "actualTimeLocal": "2026-03-10 09:30+07:00",
+        "terminal": "T1",
+        "quality": [
+          "Basic",
+          "Live"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTimeLocal": "2026-03-10 10:50+07:00",
+        "scheduledTimeUtc": "2026-03-10 03:50Z",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "number": "QH 201",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A221",
+        "model": "Airbus A320neo"
+      },
+      "airline": {
+        "name": "Bamboo Airways",
+        "iata": "QH",
+        "icao": "BAV"
+      }
+    },
+    {
+      "departure": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTimeLocal": "2026-03-10 07:00+07:00",
+        "scheduledTimeUtc": "2026-03-10 00:00Z",
+        "actualTimeLocal": "2026-03-10 07:00+07:00",
+        "terminal": "T1",
+        "quality": [
+          "Basic",
+          "Live"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVDN",
+          "iata": "DAD",
+          "name": "Da Nang",
+          "shortName": "Da Nang",
+          "municipalityName": "Da Nang",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 16.0439,
+            "lon": 108.199
+          }
+        },
+        "scheduledTimeLocal": "2026-03-10 08:20+07:00",
+        "scheduledTimeUtc": "2026-03-10 01:20Z",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "number": "QH 201",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A221",
+        "model": "Airbus A320neo"
+      },
+      "airline": {
+        "name": "Bamboo Airways",
+        "iata": "QH",
+        "icao": "BAV"
+      }
+    }
+  ]
+}

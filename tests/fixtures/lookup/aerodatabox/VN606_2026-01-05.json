@@ -1,0 +1,425 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 11:00Z",
+          "local": "2026-01-05 18:00+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 13:05Z",
+          "local": "2026-01-05 20:05+07:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 606",
+      "callSign": "HVN606",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A600",
+        "modeS": "888123",
+        "model": "Airbus A321"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    },
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 -1:00Z",
+          "local": "2026-01-05 06:00+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 01:05Z",
+          "local": "2026-01-05 08:05+07:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 606",
+      "callSign": "HVN606",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A601",
+        "modeS": "888123",
+        "model": "Airbus A321"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    },
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 07:00Z",
+          "local": "2026-01-05 14:00+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 09:05Z",
+          "local": "2026-01-05 16:05+07:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 606",
+      "callSign": "HVN606",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A602",
+        "modeS": "888123",
+        "model": "Airbus A321"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    },
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 01:00Z",
+          "local": "2026-01-05 08:00+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 03:05Z",
+          "local": "2026-01-05 10:05+07:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 606",
+      "callSign": "HVN606",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A603",
+        "modeS": "888123",
+        "model": "Airbus A321"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    },
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 03:00Z",
+          "local": "2026-01-05 10:00+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 05:05Z",
+          "local": "2026-01-05 12:05+07:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 606",
+      "callSign": "HVN606",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A604",
+        "modeS": "888123",
+        "model": "Airbus A321"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    },
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 05:00Z",
+          "local": "2026-01-05 12:00+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "iata": "HAN",
+          "name": "Hanoi",
+          "shortName": "Hanoi",
+          "municipalityName": "Hanoi",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 21.2212,
+            "lon": 105.807
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 07:05Z",
+          "local": "2026-01-05 14:05+07:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 606",
+      "callSign": "HVN606",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A605",
+        "modeS": "888123",
+        "model": "Airbus A321"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    }
+  ]
+}

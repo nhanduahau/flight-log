@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "name": "Ho Chi Minh City",
+          "timeZone": "Asia/Ho_Chi_Minh"
+        },
+        "scheduledTimeLocal": "2026-01-05 06:00+07:00",
+        "scheduledTimeUtc": "2026-01-04 23:00Z"
+      },
+      "arrival": {
+        "airport": {
+          "icao": "VVNB",
+          "name": "Hanoi",
+          "timeZone": "Asia/Ho_Chi_Minh"
+        },
+        "scheduledTimeUtc": "2026-01-05 01:05Z"
+      },
+      "number": "VN 600",
+      "status": "Arrived",
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    }
+  ]
+}

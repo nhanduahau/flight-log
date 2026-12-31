@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+data/*.db
+data/*.db-*
+data/*.csv
+data/tickets.local.json
+data/tickets.local.json.*.tmp
+.env.local
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.tmp/

@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "body": {
+    "response": [
+      {
+        "name": "Alpha Air",
+        "icao": "AAA",
+        "iata": "XY",
+        "country": "Nowhere",
+        "country_iso": "ZZ",
+        "callsign": "ALPHA"
+      },
+      {
+        "name": "Bravo Air",
+        "icao": "BBB",
+        "iata": "XY",
+        "country": "Nowhere",
+        "country_iso": "ZZ",
+        "callsign": "BRAVO"
+      },
+      {
+        "name": "Charlie Air",
+        "icao": "CCC",
+        "iata": "XY",
+        "country": "Nowhere",
+        "country_iso": "ZZ",
+        "callsign": "CHARLIE"
+      },
+      {
+        "name": "Delta Air",
+        "icao": "DDD",
+        "iata": "XY",
+        "country": "Nowhere",
+        "country_iso": "ZZ",
+        "callsign": "DELTA"
+      }
+    ]
+  }
+}

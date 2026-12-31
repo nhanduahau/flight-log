@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "body": {
+    "response": {
+      "aircraft": {
+        "type": "A321-231",
+        "icao_type": "A321",
+        "manufacturer": "Airbus",
+        "mode_s": "888321",
+        "registration": "VN-A321",
+        "registered_owner_country_iso_name": "VN",
+        "registered_owner_country_name": "Vietnam",
+        "registered_owner_operator_flag_code": "HVN",
+        "registered_owner": "Vietnam Airlines",
+        "url_photo": null,
+        "url_photo_thumbnail": null
+      }
+    }
+  }
+}

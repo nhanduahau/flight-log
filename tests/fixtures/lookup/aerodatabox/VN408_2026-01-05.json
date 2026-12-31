@@ -1,0 +1,143 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 16:50Z",
+          "local": "2026-01-05 23:50+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "RKSI",
+          "iata": "ICN",
+          "name": "Seoul",
+          "municipalityName": "Seoul",
+          "countryCode": "KR",
+          "timeZone": "Asia/Seoul",
+          "location": {
+            "lat": 37.46,
+            "lon": 126.44
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-05 22:00Z",
+          "local": "2026-01-06 07:00+09:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 408",
+      "callSign": "HVN408",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A862",
+        "modeS": "888123",
+        "model": "Boeing 787-9"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    },
+    {
+      "greatCircleDistance": {
+        "meter": 1160000,
+        "km": 1160,
+        "mile": 720,
+        "nm": 626,
+        "feet": 3805774
+      },
+      "departure": {
+        "airport": {
+          "icao": "VVTS",
+          "iata": "SGN",
+          "name": "Ho Chi Minh City",
+          "shortName": "Ho Chi Minh City",
+          "municipalityName": "Ho Chi Minh City",
+          "countryCode": "VN",
+          "timeZone": "Asia/Ho_Chi_Minh",
+          "location": {
+            "lat": 10.8188,
+            "lon": 106.652
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-04 16:50Z",
+          "local": "2026-01-04 23:50+07:00"
+        },
+        "terminal": "1",
+        "quality": [
+          "Basic"
+        ]
+      },
+      "arrival": {
+        "airport": {
+          "icao": "RKSI",
+          "iata": "ICN",
+          "name": "Seoul",
+          "municipalityName": "Seoul",
+          "countryCode": "KR",
+          "timeZone": "Asia/Seoul",
+          "location": {
+            "lat": 37.46,
+            "lon": 126.44
+          }
+        },
+        "scheduledTime": {
+          "utc": "2026-01-04 22:00Z",
+          "local": "2026-01-05 07:00+09:00"
+        },
+        "quality": [
+          "Basic"
+        ]
+      },
+      "lastUpdatedUtc": "2026-03-14 01:20Z",
+      "number": "VN 408",
+      "callSign": "HVN408",
+      "status": "Arrived",
+      "codeshareStatus": "IsOperator",
+      "isCargo": false,
+      "aircraft": {
+        "reg": "VN-A861",
+        "modeS": "888123",
+        "model": "Boeing 787-9"
+      },
+      "airline": {
+        "name": "Vietnam Airlines",
+        "iata": "VN",
+        "icao": "HVN"
+      }
+    }
+  ]
+}
